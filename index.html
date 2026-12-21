@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#593ae9">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Радар подписок</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="core.js"></script>
+  <script defer src="exchange.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#overview"><img src="icon.svg" width="36" height="36" alt="">Радар подписок</a>
+      <nav id="nav" aria-label="Разделы"></nav>
+      <button id="workspace" class="outline" data-action="workspace"></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Включите JavaScript в браузере для работы с подписками.</noscript>
+    <div id="warning" role="alert" hidden></div>
+    <div id="screen"></div>
+  </main>
+  <footer class="wrap"></footer>
+  <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
+  <input type="file" id="file" accept=".csv,text/csv" hidden>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
